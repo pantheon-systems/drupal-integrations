@@ -172,6 +172,9 @@ if (isset($_ENV['PANTHEON_ROLLING_TMP']) && isset($_ENV['PANTHEON_DEPLOYMENT_IDE
  * Install the Pantheon Service Provider to hook Pantheon services into
  * Drupal 11 and later. This service provider handles operations such as
  * clearing the Pantheon edge cache whenever the Drupal cache is rebuilt.
+ *
+ * PantheonServiceProvider11 is used for Drupal 11 and later, including
+ * Drupal 12.
  */
 if (isset($_ENV['PANTHEON_ENVIRONMENT'])) {
   $GLOBALS['conf']['container_service_providers']['PantheonServiceProvider'] = '\Pantheon\Internal\PantheonServiceProvider11';
